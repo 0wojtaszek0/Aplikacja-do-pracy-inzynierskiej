@@ -22,10 +22,10 @@ SOLVERS = {
 }
 
 DIAGRAM_PATHS = {
-    "SIR": "assets/diagram_SIR.png",
-    "SEIR": "assets/diagram_SEIR.png",
-    "SEIRV": "assets/diagram_SEIRV.png",
-    "SEIQRV": "assets/diagram_SEIQRV.png",
+    "SIR": "diagrams/diagram_SIR.png",
+    "SEIR": "diagrams/diagram_SEIR.png",
+    "SEIRV": "diagrams/diagram_SEIRV.png",
+    "SEIQRV": "diagrams/diagram_SEIQRV.png",
 }
 
 OPTIMAL_CONTROL_LABEL = "Sterowanie optymalne (forward-backward sweep)"
